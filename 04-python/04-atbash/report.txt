@@ -1,0 +1,2 @@
+Şifreleme | input.txt -> encrypted.txt | 18400 ns
+Şifre çözme | encrypted.txt -> decrypted.txt | 10100 ns
