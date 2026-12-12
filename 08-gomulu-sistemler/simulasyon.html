@@ -31,7 +31,7 @@ function goster(){
  const pwm=btn.checked?0:Math.floor(adc.value/4)
  document.querySelector('#lcd').textContent=['Ortam aydinlatmasi','ADC: '+adc.value,'PWM: '+pwm,btn.checked?'Durduruldu':'Otomatik'].join('\n')
  document.querySelector('#led').style.opacity=pwm/255
- document.querySelector('#durum').textContent='D11 görev döngüsü %'+Math.round(pwm/255*100)+' · Kart LED’i '+(pwm?'açık':'kapalı')
+ document.querySelector('#durum').textContent='D6 görev döngüsü %'+Math.round(pwm/255*100)+' · Kart LED’i '+(pwm?'açık':'kapalı')
 }
 document.addEventListener('input',goster)
 goster()

@@ -5,7 +5,7 @@
 LiquidCrystal_I2C lcd(0x27, 20, 4);
 const int sensor = A0;
 const int dugme = PA15;  // D7
-const int led = PA7;     // D11
+const int led = PB5;     // D6
 
 void setup() {
   pinMode(dugme, INPUT_PULLUP);

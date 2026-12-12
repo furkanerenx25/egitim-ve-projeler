@@ -14,12 +14,12 @@
     ["kart:D2","lcd:SDA","orange",[]],
     ["kart:5V.1","lcd:VCC","red",[]],
     ["kart:GND.9","lcd:GND","black",[]],
-    ["kart:3V3","ldr:VCC","red",[]],
+    ["kart:3V3.2","ldr:VCC","red",[]],
     ["kart:GND.9","ldr:GND","black",[]],
     ["kart:A0","ldr:AO","purple",[]],
     ["kart:D7","btn:1.l","blue",[]],
     ["btn:2.l","kart:GND.9","black",[]],
-    ["kart:D11","r:1","orange",[]],
+    ["kart:D6","r:1","orange",[]],
     ["r:2","led:A","orange",[]],
     ["led:C","kart:GND.9","black",[]]
   ]
