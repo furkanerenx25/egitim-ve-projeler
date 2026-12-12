@@ -1,5 +1,5 @@
 # Python
 
-Eğitim çalışmaları ve teslim dosyaları bu klasöre eklenecek.
+## Proje 1 — [Kümelerle temel işlemler](01-kume-islemleri/)
 
-Son eklenen görev: [ATM para çekme akış şeması](../02-algoritma/)
+Program iki sayı listesini JSON dosyasından okur. Birleşim, kesişim ve iki yönlü fark işlemlerinin sonuçlarını ve sürelerini `output.json` dosyasına kaydeder.
