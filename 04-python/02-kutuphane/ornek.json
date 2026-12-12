@@ -1,0 +1,6 @@
+{
+  "kitaplar": [
+    {"ad": "Kürk Mantolu Madonna", "yazar": "Sabahattin Ali", "isbn": "9789753638029", "adet": 3, "odunc": []},
+    {"ad": "1984", "yazar": "George Orwell", "isbn": "9789750718533", "adet": 2, "odunc": []}
+  ]
+}

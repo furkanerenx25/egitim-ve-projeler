@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "editor": "wokwi",
+  "parts": [
+    {"type":"board-st-nucleo-c031c6","id":"kart","top":0,"left":0,"attrs":{}},
+    {"type":"wokwi-lcd2004","id":"lcd","top":0,"left":410,"attrs":{"pins":"i2c"}},
+    {"type":"wokwi-photoresistor-sensor","id":"ldr","top":240,"left":-200,"attrs":{"lux":"100"}},
+    {"type":"wokwi-pushbutton","id":"btn","top":270,"left":450,"attrs":{"color":"blue"}},
+    {"type":"wokwi-resistor","id":"r","top":220,"left":410,"attrs":{"value":"330"}},
+    {"type":"wokwi-led","id":"led","top":190,"left":545,"attrs":{"color":"orange"}}
+  ],
+  "connections": [
+    ["kart:D8","lcd:SCL","green",[]],
+    ["kart:D2","lcd:SDA","orange",[]],
+    ["kart:5V.1","lcd:VCC","red",[]],
+    ["kart:GND.9","lcd:GND","black",[]],
+    ["kart:3V3","ldr:VCC","red",[]],
+    ["kart:GND.9","ldr:GND","black",[]],
+    ["kart:A0","ldr:AO","purple",[]],
+    ["kart:D7","btn:1.l","blue",[]],
+    ["btn:2.l","kart:GND.9","black",[]],
+    ["kart:D11","r:1","orange",[]],
+    ["r:2","led:A","orange",[]],
+    ["led:C","kart:GND.9","black",[]]
+  ]
+}

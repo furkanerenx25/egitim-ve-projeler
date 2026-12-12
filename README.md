@@ -19,4 +19,4 @@ Bu depo, eğitim programı kapsamında hazırlanan uygulamaları, görevleri ve 
 - [Mission Planner](13-mission-planner/)
 - [Diğer Görevler](diger-gorevler/)
 
-Son eklenen görev: [ATM para çekme akış şeması](02-algoritma/)
+[Dört Python projesi](04-python/) · [Ortam aydınlatması simülasyonu](08-gomulu-sistemler/)

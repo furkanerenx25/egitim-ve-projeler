@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="tr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ortam aydınlatması</title>
+<style>
+body{background:#102234;color:#edf4ff;font:17px/1.55 system-ui;margin:auto;padding:5vw;max-width:650px}
+main{background:#19344c;padding:6%;border-radius:20px}
+h1{font-size:clamp(23px,5vw,34px);margin:0}
+section{display:flex;align-items:center;justify-content:space-around;margin:32px 0;gap:14px}
+pre{border:6px solid #071b25;background:#baf1c0;color:#123f36;padding:16px;font:bold clamp(13px,3vw,22px)/1.6 monospace}
+i{display:block;background:#ffae36;width:clamp(36px,9vw,84px);aspect-ratio:1;border-radius:100%;box-shadow:0 0 34px #fcaa27}
+input{accent-color:#81e1ca}input[type=range]{width:100%}
+div{display:flex;justify-content:space-between;font-size:14px;color:#b9d1e2}
+label{display:block;margin-top:20px}small{color:#b9d1e2}
+</style>
+<main>
+<small>STM32 Nucleo C031C6 · Davranış modeli</small>
+<h1>Ortam aydınlatması</h1>
+<section><pre aria-live="polite" id="lcd"></pre><i id="led"></i></section>
+<label for="adc">Işık sensörü · A0</label>
+<input type="range" min="0" max="1023" value="512" id="adc">
+<div><span>Aydınlık · 0</span><span>Karanlık · 1023</span></div>
+<label><input id="btn" type="checkbox"> D7 düğmesini basılı tut</label>
+<p id="durum"></p>
+</main>
+<p>Kaydırıcı sensörün sayısal okumasını temsil eder. Model, kart kodundaki hesaplamayı tarayıcıda tekrarlar. Donanım emülasyonu yapmaz.</p>
+<script>
+const adc=document.querySelector('#adc'), btn=document.querySelector('#btn')
+function goster(){
+ const pwm=btn.checked?0:Math.floor(adc.value/4)
+ document.querySelector('#lcd').textContent=['Ortam aydinlatmasi','ADC: '+adc.value,'PWM: '+pwm,btn.checked?'Durduruldu':'Otomatik'].join('\n')
+ document.querySelector('#led').style.opacity=pwm/255
+ document.querySelector('#durum').textContent='D11 görev döngüsü %'+Math.round(pwm/255*100)+' · Kart LED’i '+(pwm?'açık':'kapalı')
+}
+document.addEventListener('input',goster)
+goster()
+</script>
+</html>

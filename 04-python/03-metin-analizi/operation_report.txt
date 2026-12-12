@@ -1,0 +1,12 @@
+Kelime sayısı: 14
+En sık kelime: kedi (3 kez)
+Cümle sayısı: 3
+Ortalama kelime uzunluğu: 4.50
+Aranan kelime: kedi
+Eşleşme sayısı: 3
+Yeni kelime: köpek
+Değiştirilen kelime sayısı: 3
+Kaydedildi: guncel_metin.txt
+Analiz süresi: 1347700 ns
+Arama süresi: 21600 ns
+Değiştirme süresi: 4600 ns
